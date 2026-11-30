@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Register</h2>
+  <form id="form" novalidate>
+    <input type="text" id="username" placeholder="Username">
+    <p class="error" id="username-error"></p>
+
+    <input type="email" id="email" placeholder="Email">
+    <p class="error" id="email-error"></p>
+
+    <input type="password" id="password" placeholder="Password">
+    <p class="error" id="password-error"></p>
+
+    <select id="country">
+      <option value="">Pumili ng bansa</option>
+      <option value="PH">Philippines</option>
+      <option value="JP">Japan</option>
+      <option value="US">United States</option>
+    </select>
+    <p class="error" id="country-error"></p>
+
+    <label>
+      <input type="checkbox" id="terms"> I agree to the Terms
+    </label>
+    <p class="error" id="terms-error"></p>
+
+    <button type="submit">Register</button>
+    <p id="success"></p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
